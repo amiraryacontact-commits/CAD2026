@@ -1,0 +1,107 @@
+{
+  "projectConfig": {
+    "grid": {
+      "x": {
+        "coords": [
+          0,
+          6.0,
+          8.8,
+          14.8
+        ],
+        "spacing": [
+          6.0,
+          2.8,
+          6.0
+        ]
+      },
+      "z": {
+        "count": 3,
+        "spacing": 6.0
+      }
+    }
+  },
+  "materials": {
+    "general_concrete": {
+      "color": 13421772,
+      "roughness": 0.9,
+      "metalness": 0.1
+    },
+    "column_concrete": {
+      "color": 14540253,
+      "roughness": 0.8,
+      "metalness": 0.2
+    },
+    "dark_concrete": {
+      "color": 8947848,
+      "roughness": 0.9,
+      "metalness": 0.1
+    },
+    "light_concrete": {
+      "color": 15658734,
+      "roughness": 0.8,
+      "metalness": 0.1
+    }
+  },
+  "elements": {
+    "foundation": {
+      "name": "Cup Foundation",
+      "dimensions": {
+        "width": 0.8,
+        "height": 0.6,
+        "depth": 0.8
+      },
+      "materialId": "general_concrete"
+    },
+    "plinthColumn": {
+      "name": "Plinth Column",
+      "dimensions": {
+        "width": 0.4,
+        "height": 0.75,
+        "depth": 0.4
+      },
+      "materialId": "column_concrete",
+      "baseLevel": 0.6
+    },
+    "foundationStrip": {
+      "name": "Foundation Strip",
+      "dimensions": {
+        "width": 0.6,
+        "height": 0.6
+      },
+      "materialId": "dark_concrete"
+    },
+    "plinthWall": {
+      "name": "Plinth Wall",
+      "dimensions": {
+        "width": 0.4,
+        "height": 0.75
+      },
+      "materialId": "light_concrete",
+      "baseLevel": 0.6
+    },
+    "column": {
+      "name": "Floor Column",
+      "dimensions": {
+        "width": 0.4,
+        "height": 3.0,
+        "depth": 0.4
+      },
+      "materialId": "column_concrete"
+    },
+    "beam": {
+      "name": "Beam (Rigel)",
+      "dimensions": {
+        "width": 0.4,
+        "height": 0.4
+      },
+      "materialId": "general_concrete"
+    },
+    "slab": {
+      "name": "Monolithic Slab",
+      "dimensions": {
+        "height": 0.15
+      },
+      "materialId": "general_concrete"
+    }
+  }
+}

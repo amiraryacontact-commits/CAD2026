@@ -1,0 +1,5 @@
+{
+    "rules": {
+        "custom-rules/no-non-english": "warn"
+    }
+}
